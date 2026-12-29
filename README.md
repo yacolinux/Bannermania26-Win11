@@ -4,7 +4,7 @@ Réplica visual retro del clásico **BannerMania** (Brøderbund / Pixellite Grou
 
 ## Ejecución rápida en Windows 11 (sin instalar nada)
 
-El ejecutable portable de 64 bits está incluido en [`dist/BannerMania-Win11.exe`](dist/BannerMania-Win11.exe) (y en la sección **Releases** del repositorio):
+El ejecutable portable de 64 bits está incluido en [`dist/BannerMania-Win11.exe`](dist/BannerMania-Win11.exe):
 
 1. Descargá `BannerMania-Win11.exe`.
 2. Hacé doble clic para abrir la aplicación (no requiere instalar Python ni librerías).
